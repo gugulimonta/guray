@@ -1,0 +1,8 @@
+{
+  "name": "guray",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/gugulimonta/guray/builds/plugins.json"
+  ]
+}

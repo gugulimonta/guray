@@ -1,0 +1,17 @@
+{
+  "builtAt": "2026-12-15T04:30:34.794Z",
+  "repo": "gugulimonta/guray",
+  "sites": 7,
+  "bundles": 0,
+  "cloudstreamModules": [
+    "DiziizleNet",
+    "FilmIzleModu",
+    "Fullfilmizle",
+    "Hdfilmcehennemi",
+    "JetFilmizle",
+    "KultFilmler",
+    "Webteizle"
+  ],
+  "nuvioProviders": 7,
+  "errors": []
+}
