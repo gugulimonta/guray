@@ -42,10 +42,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
-        "fileHash": "sha256-afd9532e310dd962787d7eb3a826c734e70725cb313dd2e773941f08758310d4",
+        "fileHash": "sha256-e0c18c9d1740583c9344d8b0b92079c89522acfce5d1e47c41b7e5806c3a698c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132909,
+        "fileSize": 132943,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -55,7 +55,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12003,
         "internalName": "Fullfilmizle",
         "description": "Fullfilmizle (fullfilmizlede.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/Fullfilmizle.cs3",
