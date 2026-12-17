@@ -1,6 +1,6 @@
 {
   "name": "guray",
-  "version": "2026.12.15",
+  "version": "2026.12.17",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "gugulimonta",
   "scrapers": [
@@ -51,7 +51,7 @@
       "id": "fullfilmizle",
       "name": "Fullfilmizle",
       "description": "fullfilmizlede.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.3",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
