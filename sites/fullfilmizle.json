@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",
@@ -84,7 +84,13 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["p.playturka.space"],
+    "capturedHosts": [
+      "p.playturka.space",
+      "n.2turk.store",
+      "n.vidproxy-4.site",
+      "n.mediaturka.sbs",
+      "n.vidproxy-2.site"
+    ],
     "ajax": []
   },
   "nuvio": {
