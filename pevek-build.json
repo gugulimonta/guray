@@ -1,10 +1,11 @@
 {
-  "builtAt": "2026-12-21T03:07:37.172Z",
+  "builtAt": "2026-12-21T03:49:11.187Z",
   "repo": "gugulimonta/guray",
-  "sites": 10,
+  "sites": 11,
   "bundles": 0,
   "cloudstreamModules": [
     "DiziizleNet",
+    "FilmciBabaFilmIzle",
     "FilmIzleModu",
     "FilmMakinesi",
     "FilmMakinesi2",
@@ -15,7 +16,10 @@
     "KultFilmler",
     "Webteizle"
   ],
-  "nuvioProviders": 10,
-  "nuvioPackets": [],
+  "nuvioProviders": 11,
+  "nuvioPackets": [
+    "nuvio-paket/dizi-1/manifest.json",
+    "nuvio-paket/karma-1/manifest.json"
+  ],
   "errors": []
 }

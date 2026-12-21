@@ -1,0 +1,229 @@
+{
+  "id": "pevek.gugulimonta.guray.karma-1",
+  "name": "guray · Karma 1",
+  "version": "2026.12.21",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
+  "author": "gugulimonta",
+  "scrapers": [
+    {
+      "id": "filmcibabafilmizle",
+      "name": "filmci baba ► Film izle",
+      "description": "filmizlefull.click — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/filmcibabafilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizlefull.click&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmizlemodu",
+      "name": "Film İzle Modu",
+      "description": "filmizlemodu.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/filmizlemodu.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizlemodu.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmakinesi",
+      "name": "FilmMakinesi",
+      "description": "filmmakinesi.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/filmmakinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmakinesi2",
+      "name": "FilmMakinesi 2",
+      "description": "filmakinesi.biz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/filmmakinesi2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmakinesi.biz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "fullfilmizle",
+      "name": "Fullfilmizle",
+      "description": "fullfilmizlede.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.3",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/fullfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmkedisi",
+      "name": "HD Film Kedisi",
+      "description": "hdfilmkedisi.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/hdfilmkedisi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "jetfilmizle",
+      "name": "JetFilmizle",
+      "description": "jetfilmizle.eu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/jetfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "kultfilmler",
+      "name": "Kült Filmler",
+      "description": "kultfilmler.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/kultfilmler.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "webteizle",
+      "name": "Webteizle",
+      "description": "webteizle.info — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.3",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "../../providers/webteizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}

@@ -27,6 +27,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmcibabafilmizle",
+      "name": "filmci baba ► Film izle",
+      "description": "filmizlefull.click — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmcibabafilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmizlefull.click&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "filmizlemodu",
       "name": "Film İzle Modu",
       "description": "filmizlemodu.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
