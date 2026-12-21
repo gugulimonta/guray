@@ -20,6 +20,27 @@
         "name": "DiziizleNet"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlefull.click&sz=128",
+        "fileHash": "sha256-09f4e7742feae9557419590dbbc867f278bcf38083091509514bb13510bca574",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/guray",
+        "fileSize": 355953,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "FilmciBabaFilmIzle",
+        "description": "filmci baba \u25ba Film izle (filmizlefull.click) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/FilmciBabaFilmIzle.cs3",
+        "name": "FilmciBabaFilmIzle"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlemodu.com&sz=128",
         "fileHash": "sha256-b770510d38d7cf077da8a48f43b4f50109fbb2953588e141c799a05e5b8d9dc7",
         "apiVersion": 1,
