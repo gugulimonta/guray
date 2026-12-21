@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziizle.you&sz=128",
-        "fileHash": "sha256-5c86dd30c6673ddb7bb0f598b990d0edf85bd06dddd4150ffc69c0e2fd3c35a2",
+        "fileHash": "sha256-0a64e2ff314e4acf544c35bdcda6539f6b2f398148db3a7951aeaefe9d566c73",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132692,
+        "fileSize": 356077,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,18 +13,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35001,
         "internalName": "DiziizleNet",
-        "description": "Diziizle.net (diziizle.you) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Diziizle.net (diziizle.you) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/DiziizleNet.cs3",
         "name": "DiziizleNet"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmizlemodu.com&sz=128",
-        "fileHash": "sha256-9e3859521c68a138ad540de9a5fb82356ab06def43811b5f6b815fe47ae6f847",
+        "fileHash": "sha256-b770510d38d7cf077da8a48f43b4f50109fbb2953588e141c799a05e5b8d9dc7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132699,
+        "fileSize": 356048,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,18 +34,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35001,
         "internalName": "FilmIzleModu",
-        "description": "Film \u0130zle Modu (filmizlemodu.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Film \u0130zle Modu (filmizlemodu.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/FilmIzleModu.cs3",
         "name": "FilmIzleModu"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
-        "fileHash": "sha256-e0c18c9d1740583c9344d8b0b92079c89522acfce5d1e47c41b7e5806c3a698c",
+        "fileHash": "sha256-ef36011d19423de63b87fb8ec8e8b651d43ced15a876ee264c04fec1318e03c2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132943,
+        "fileSize": 356292,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -55,18 +55,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12003,
+        "version": 35003,
         "internalName": "Fullfilmizle",
-        "description": "Fullfilmizle (fullfilmizlede.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Fullfilmizle (fullfilmizlede.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/Fullfilmizle.cs3",
         "name": "Fullfilmizle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-6a9964806b2ef0418d92cc60c030e8306a2c767b757cdd60e52cbbe4096b39df",
+        "fileHash": "sha256-bfef2afb1ef98dbc6d31814057ffaf2da476b57244e79185e576c43df53564ff",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132269,
+        "fileSize": 355649,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -76,18 +76,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35001,
         "internalName": "Hdfilmcehennemi",
-        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/Hdfilmcehennemi.cs3",
         "name": "Hdfilmcehennemi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
-        "fileHash": "sha256-832281739b99e2001a379737edb9a8a5b5133d81d16439d58054bdceef5cdb58",
+        "fileHash": "sha256-eef3e196a73e16cf2f7e99e81dd5f1b1445bc5f40f9ddd29a0001cf97f555b90",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132951,
+        "fileSize": 356304,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -97,18 +97,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35001,
         "internalName": "JetFilmizle",
-        "description": "JetFilmizle (jetfilmizle.eu) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "JetFilmizle (jetfilmizle.eu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/JetFilmizle.cs3",
         "name": "JetFilmizle"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
-        "fileHash": "sha256-d0c4f3e775961b1a533a982f8fd39c868b95119d5ce2d8af37571a8b782cd932",
+        "fileHash": "sha256-ba3504ab441bdea39cf3bd30ba3dab109399075476e7617e975eb3589e277537",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132442,
+        "fileSize": 355839,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -118,18 +118,18 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35001,
         "internalName": "KultFilmler",
-        "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "K\u00fclt Filmler (kultfilmler.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/KultFilmler.cs3",
         "name": "KultFilmler"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
-        "fileHash": "sha256-d45464a78366600ff64e3875079e7183ed162445ca40c324faa92511bbd5b6fa",
+        "fileHash": "sha256-8709be3b1370cfe247887921455c7ab4cfedfff8b5bb186b5d3c73d1df98078d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/gugulimonta/guray",
-        "fileSize": 132558,
+        "fileSize": 355981,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -139,9 +139,9 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 35003,
         "internalName": "Webteizle",
-        "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/Webteizle.cs3",
         "name": "Webteizle"
     }
