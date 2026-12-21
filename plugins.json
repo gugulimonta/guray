@@ -83,6 +83,27 @@
         "name": "Hdfilmcehennemi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+        "fileHash": "sha256-21b070bbe076903402e1283a7ce6bf6e5e20b2ba5fd906e6c993a29d0118fd1a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/guray",
+        "fileSize": 356201,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "HDFilmKedisi",
+        "description": "HD Film Kedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/HDFilmKedisi.cs3",
+        "name": "HDFilmKedisi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=128",
         "fileHash": "sha256-eef3e196a73e16cf2f7e99e81dd5f1b1445bc5f40f9ddd29a0001cf97f555b90",
         "apiVersion": 1,
