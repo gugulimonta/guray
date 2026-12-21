@@ -71,6 +71,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmmakinesi2",
+      "name": "FilmMakinesi 2",
+      "description": "filmakinesi.biz — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmakinesi2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmakinesi.biz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "fullfilmizle",
       "name": "Fullfilmizle",
       "description": "fullfilmizlede.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
