@@ -62,6 +62,27 @@
         "name": "FilmMakinesi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmakinesi.biz&sz=128",
+        "fileHash": "sha256-4902619f6a37265f648a4e983fd480f9ce73fb020742319af3cd398634c261b9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/gugulimonta/guray",
+        "fileSize": 355937,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "gugulimonta"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "FilmMakinesi2",
+        "description": "FilmMakinesi 2 (filmakinesi.biz) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/gugulimonta/guray/builds/FilmMakinesi2.cs3",
+        "name": "FilmMakinesi2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullfilmizlede.com&sz=128",
         "fileHash": "sha256-ef36011d19423de63b87fb8ec8e8b651d43ced15a876ee264c04fec1318e03c2",
         "apiVersion": 1,
