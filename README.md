@@ -14,6 +14,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/gugulimont
 - **Film İzle Modu** — https://filmizlemodu.com
 - **Fullfilmizle** — https://fullfilmizlede.com
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
+- **HD Film Kedisi** — https://hdfilmkedisi.com
 - **JetFilmizle** — https://jetfilmizle.eu
 - **Kült Filmler** — https://kultfilmler.net
 - **Webteizle** — https://webteizle.info
