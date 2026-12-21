@@ -1,14 +1,15 @@
 {
+  "id": "pevek.gugulimonta.guray",
   "name": "guray",
-  "version": "2026.12.17",
-  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "version": "2026.12.21",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "gugulimonta",
   "scrapers": [
     {
       "id": "diziizlenet",
       "name": "Diziizle.net",
-      "description": "diziizle.you — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "diziizle.you — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
       "author": "gugulimonta",
       "supportedTypes": [
         "tv"
@@ -28,8 +29,8 @@
     {
       "id": "filmizlemodu",
       "name": "Film İzle Modu",
-      "description": "filmizlemodu.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "filmizlemodu.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
@@ -50,8 +51,8 @@
     {
       "id": "fullfilmizle",
       "name": "Fullfilmizle",
-      "description": "fullfilmizlede.com — Pêvek ile üretildi",
-      "version": "12.0.3",
+      "description": "fullfilmizlede.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.3",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
@@ -72,8 +73,8 @@
     {
       "id": "hdfilmcehennemi",
       "name": "Hdfilmcehennemi",
-      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
@@ -94,8 +95,8 @@
     {
       "id": "jetfilmizle",
       "name": "JetFilmizle",
-      "description": "jetfilmizle.eu — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "jetfilmizle.eu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
@@ -116,8 +117,8 @@
     {
       "id": "kultfilmler",
       "name": "Kült Filmler",
-      "description": "kultfilmler.net — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "kultfilmler.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",
@@ -138,8 +139,8 @@
     {
       "id": "webteizle",
       "name": "Webteizle",
-      "description": "webteizle.info — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "description": "webteizle.info — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.3",
       "author": "gugulimonta",
       "supportedTypes": [
         "movie",

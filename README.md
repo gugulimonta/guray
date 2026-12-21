@@ -1,6 +1,6 @@
 # guray
 
-Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır
 
 ## CloudStream
 Depo adresi: `https://raw.githubusercontent.com/gugulimonta/guray/builds/repo.json`
