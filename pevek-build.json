@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-21T03:49:11.187Z",
+  "builtAt": "2026-12-22T04:00:14.786Z",
   "repo": "gugulimonta/guray",
-  "sites": 11,
+  "sites": 12,
   "bundles": 0,
   "cloudstreamModules": [
     "DiziizleNet",
@@ -9,6 +9,7 @@
     "FilmIzleModu",
     "FilmMakinesi",
     "FilmMakinesi2",
+    "Filmmakinesi3",
     "Fullfilmizle",
     "Hdfilmcehennemi",
     "HDFilmKedisi",
@@ -16,10 +17,11 @@
     "KultFilmler",
     "Webteizle"
   ],
-  "nuvioProviders": 11,
+  "nuvioProviders": 12,
   "nuvioPackets": [
     "nuvio-paket/dizi-1/manifest.json",
-    "nuvio-paket/karma-1/manifest.json"
+    "nuvio-paket/karma-1/manifest.json",
+    "nuvio-paket/karma-2/manifest.json"
   ],
   "errors": []
 }

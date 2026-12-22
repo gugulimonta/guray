@@ -1,7 +1,7 @@
 {
   "id": "pevek.gugulimonta.guray",
   "name": "guray",
-  "version": "2026.12.21",
+  "version": "2026.12.22",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "gugulimonta",
   "scrapers": [
@@ -105,6 +105,28 @@
       "filename": "providers/filmmakinesi2.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=filmakinesi.biz&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmmakinesi3",
+      "name": "Filmmakinesi 3",
+      "description": "filmmakinesi.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "gugulimonta",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/filmmakinesi3.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
       "contentLanguage": [
         "tr"
       ],
